@@ -3,138 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="OECD Analytical AMNE：2000—2023 年中国最终控股企业在东南亚六国的总产出、行业构成和统计口径。">
-  <meta name="theme-color" content="#063b9e">
-  <title>中国出海企业在东南亚六国的总产出｜OECD 数据解读</title>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+  <meta name="description" content="Research Related 研究项目目录">
+  <title>研究项目｜Research Related</title>
+  <style>
+    :root{font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;color:#10264f;background:#f3f7ff}
+    *{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{background:#fff;border-bottom:1px solid #dbe5f5}
+    header .wrap{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:19px;font-weight:800;letter-spacing:-.025em}.brand span{color:#0754d5}
+    .tag{font-size:12px;font-weight:700;letter-spacing:.12em;color:#456187}
+    main{padding:74px 0 100px}.eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;color:#0754d5}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.12;letter-spacing:-.055em;margin:18px 0 20px}
+    .intro{max-width:680px;color:#526782;font-size:17px;line-height:1.8;margin:0 0 54px}
+    h2{font-size:23px;letter-spacing:-.03em;margin:0 0 20px}
+    .card{display:block;background:#fff;border:1px solid #dbe5f5;border-radius:20px;padding:30px 32px;box-shadow:0 12px 32px rgba(24,69,133,.07);transition:transform .15s,box-shadow .15s}
+    .card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 18px 38px rgba(24,69,133,.13);outline:none}
+    .label{display:inline-block;color:#0754d5;background:#e9f1ff;border-radius:99px;padding:7px 11px;font-size:12px;font-weight:800}
+    .card h3{font-size:25px;letter-spacing:-.035em;margin:18px 0 10px}
+    .card p{color:#526782;line-height:1.8;margin:0;max-width:800px}
+    .meta{margin-top:27px;padding-top:20px;border-top:1px solid #e4ebf6;display:flex;gap:14px;align-items:center;justify-content:space-between;color:#6e819a;font-size:13px}
+    .arrow{font-size:24px;color:#0754d5}footer{border-top:1px solid #dbe5f5;padding:24px 0;color:#6e819a;font-size:13px}
+    @media(max-width:600px){main{padding:50px 0 72px}.card{padding:24px}.meta{align-items:flex-end}}
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="返回页面顶部"><span class="brand-mark" aria-hidden="true">◈</span><span>宏观研究 <span class="brand-divider">/</span> OECD 数据全景</span></a>
-      <nav class="top-nav" aria-label="页面导航">
-        <a href="#definition">指标说明</a>
-        <a href="#transaction">交易额参考</a>
-        <a href="#overview">六国总览</a>
-        <a href="#countries">分国图表</a>
-        <a href="#sources">数据来源</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">OECD ANALYTICAL AMNE · 2026 版</p>
-          <h1>中国出海企业在东南亚六国的<br><em>年度总产出</em></h1>
-          <p class="hero-lede">基于 OECD 数据，展示 2000—2023 年中国最终控股企业在六国的总产出、行业构成与国别分布。统计对象和交易额的区别见下方口径说明。</p>
-          <div class="hero-actions"><a class="button button-light" href="#overview">查看年度图表</a><a class="text-link hero-link" href="#definition">先读指标口径 <span aria-hidden="true">↓</span></a></div>
-        </div>
-        <div class="hero-stat" aria-label="2023 年六国合计总产出">
-          <div class="hero-stat-top">2023 年 · 六国合计</div>
-          <div class="hero-number">1,475<span>亿美元</span></div>
-          <div class="hero-stat-rule"></div>
-          <p>中国最终控股企业在六国的<strong>总产出</strong></p>
-          <small>现价美元；2023 年数据含模型预测，后续可能修订</small>
-        </div>
-      </div>
-      <div class="shell hero-foot">经营所在地：印尼、马来西亚、菲律宾、新加坡、泰国、越南 <span class="dot-sep">·</span> 最终控制经济体：CHN</div>
-    </section>
-
-    <section class="section shell" id="definition">
-      <div class="section-heading">
-        <div><p class="eyebrow eyebrow-blue">01 / 指标说明</p><h2>OECD数据</h2></div>
-        <p>先看原始数据，再看六国筛选口径。</p>
-      </div>
-      <div class="definition-grid">
-        <article class="definition-card"><span class="card-tag">原始数据</span><h3>OECD 数据的原始口径</h3><p>OECD Analytical AMNE 是按<strong>企业经营所在地、行业和最终控制经济体</strong>整理的跨国企业活动估计数据，提供总产出、增加值等指标。它是协调并补全后的国家与行业数据，不是逐家企业的账本；外国附属企业的控制门槛为持股至少 50%。</p></article>
-        <article class="definition-card"><span class="card-tag">核心指标</span><h3>总产出的含义</h3><p>企业在当地生产的货物和服务的价值，<strong>未扣除</strong>购买的原材料等中间投入，因此不同于增加值或 GDP。出口相关产出也计入。</p><p class="example-line">工厂与商店的产出算法不同，下方用一瓶饮料的流转说明。</p></article>
-        <article class="definition-card"><span class="card-tag">本研究取数</span><h3>六国总产出的取数方法</h3><p>在 OECD 双边产出表中，选 <strong>2000—2023 年</strong>、六国经营所在地、全部 41 个行业及<strong>中国大陆最终控制方（CHN）</strong>；按年加总，并将“百万美元”换算为“亿美元”。香港、台湾在原表中单列，未并入 CHN；图中的 11 组行业由 41 个行业归并而成。</p></article>
-      </div>
-    </section>
-
-    <section class="section section-transaction" id="transaction">
-      <div class="shell">
-        <div class="section-heading"><div><p class="eyebrow eyebrow-blue">02 / 交易额参考</p><h2>用总产出判断交易额量级</h2></div><p>区分生产价值、销售额与实际收款。</p></div>
-        <div class="compare-panel">
-        <div class="compare-heading"><div><p class="eyebrow eyebrow-orange">METRIC RELATIONSHIP</p><h3>总产出、销售额与收款交易额</h3></div><span class="compare-badge">量级参照，不是交易额估算</span></div>
-        <div class="compare-columns">
-          <div class="compare-item"><span class="compare-label">OECD 总产出</span><p>反映六国中国控股企业的生产活动。2023 年六国合计约 <strong>1,475 亿美元</strong>，适合作量级与行业结构的起点。</p></div>
-          <div class="compare-item"><span class="compare-label">销售额与收款交易额</span><p>销售额是企业向客户销售的营业收入；收款交易额还取决于付款、退款及渠道口径。两者都不是 OECD 双边产出表中的字段。</p></div>
-        </div>
-        <div class="oecd-evidence"><strong>OECD 的行业口径提示</strong><p>批发零售、金融中介和保险业的产出通常明显低于销售额：批零产出主要体现贸易加价，保险产出也不是保费总额。多数其他服务业的产出在实务中与销售额相同；制造业等可能因产成品库存变化而不同。<a href="https://www.oecd.org/en/publications/oecd-benchmark-definition-of-foreign-direct-investment-fifth-edition_7f05c0a3-en/full-report/links-between-fdi-and-other-statistics_e6f184d4.html" target="_blank" rel="noopener noreferrer">查看 OECD 原文</a></p></div>
-        <div class="flow-example" aria-label="饮料从原料商到商店的产出与收款示例">
-          <div class="flow-example-heading"><div><span class="card-tag">一瓶饮料的流转示例</span><h4>同一条交易链中的总产出与收款</h4></div><p>四家独立企业；暂不考虑税和库存，假设每次买卖均已付款。</p></div>
-          <div class="flow-table-scroll"><table class="flow-table"><thead><tr><th scope="col">经营者</th><th scope="col">经营活动</th><th scope="col">销售收款</th><th scope="col">总产出</th></tr></thead><tbody>
-            <tr><th scope="row">原料商</th><td>生产糖浆、瓶子并卖给饮料厂</td><td>1 元</td><td>1 元</td></tr>
-            <tr><th scope="row">饮料厂</th><td>用原料制成饮料，卖给批发商</td><td>2 元</td><td>2 元</td></tr>
-            <tr><th scope="row">批发商</th><td>以 2 元购入、3 元售出</td><td>3 元</td><td>约 1 元</td></tr>
-            <tr><th scope="row">商店</th><td>以 3 元购入、4 元卖给消费者</td><td>4 元</td><td>约 1 元</td></tr>
-          </tbody><tfoot><tr><th scope="row" colspan="2">四家企业合计</th><td>10 元</td><td>约 5 元</td></tr></tfoot></table></div>
-          <div class="flow-explain"><p><strong>饮料厂计 2 元：</strong>产出是它制造的饮料价值，已包含购入的 1 元原料；计算增加值时才扣除原料等中间投入。</p><p><strong>商店计约 1 元：</strong>它提供零售服务，产出约为 4 元售价减去 3 元转售商品的进货价值。转售商品的进货款不属于商店的中间投入；电费、广告等才是计算其增加值时扣除的投入。</p></div>
-          <p class="flow-takeaway">四家企业总产出合计约 <strong>5 元</strong>，四次销售收款合计 <strong>10 元</strong>，最终零售价为 <strong>4 元</strong>。三者不能互换。若 OECD 范围内只有中国控股饮料厂，其 2 元产出可能接近销售额；若只有中国控股商店，其约 1 元产出明显低于顾客支付的 4 元。批零业因此需要单独判断产出与交易额的差距。</p>
-          <div class="flow-sources">口径依据：<a href="https://www.oecd.org/en/publications/global-investment-outlook_77e85b04-en/full-report/activity-of-multinational-enterprises_fc2e7528.html" target="_blank" rel="noopener noreferrer">OECD 总产出定义</a><a href="https://unstats.un.org/unsd/nationalaccount/docs/sna2008.pdf#page=171" target="_blank" rel="noopener noreferrer">联合国国民账户体系：批零业产出</a></div>
-        </div>
-        <div class="size-conclusion"><span>内部粗略判断</span><h3>交易额暂按千亿美元量级理解</h3><p>2023 年六国中国最终控股企业的总产出约 <strong>1,475 亿美元</strong>；多数服务业产出与销售额接近，批零等行业的销售额可能高于产出。结合上述例子，先把相关企业的收款交易额粗略放在<strong>千亿美元量级</strong>，供团队建立规模感。这个判断不是由 OECD 数据直接算出的交易额；企业覆盖、退款和第三方购物平台订单剔除仍需核实，因此不能把 1,475 亿美元当作交易额或其下限。</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="overview">
-      <div class="shell">
-        <div class="section-heading">
-          <div><p class="eyebrow eyebrow-blue">03 / 六国总览</p><h2>六国合计总产出与行业结构</h2></div>
-          <p>按年查看总产出及行业构成。</p>
-        </div>
-        <div class="chart-card">
-          <div class="chart-card-header"><div><h3>年度总产出 · 行业堆叠</h3><p>2000—2023 年｜现价亿美元</p></div><button class="download-button" type="button" data-download="ALL">下载本图数据 CSV</button></div>
-          <div class="chart-scroll" tabindex="0" aria-label="六国合计年度行业堆叠柱状图，可横向滚动"><div class="chart-stage" id="overview-chart"></div></div>
-          <div class="chart-legend" id="overview-legend" aria-label="六国合计图行业图例"></div>
-          <div class="chart-hint">柱顶为当年合计 · 点击任一柱段可固定该年的行业明细 · 手机端可左右滑动年份</div>
-        </div>
-        <div class="year-panel" id="overview-year" aria-live="polite"></div>
-        <div class="share-card" id="share-card"><div class="share-header"><div><p class="eyebrow eyebrow-blue">COUNTRY SHARE</p><h3>六国总产出的国别占比</h3><p>按当年占比从大到小排列；选择年份查看各国金额与占比。</p></div><label class="share-year-control">年份<select id="share-year" aria-label="选择国别占比年份"></select></label></div><div class="share-bar" id="share-bar" role="group" aria-label="六国占比堆叠条"></div><div class="share-grid" id="share-grid"></div><div class="share-detail" id="share-detail" aria-live="polite"></div></div>
-      </div>
-    </section>
-
-    <section class="section shell" id="countries">
-      <div class="section-heading">
-        <div><p class="eyebrow eyebrow-blue">04 / 分国图表</p><h2>六国年度总产出与行业结构</h2></div>
-        <p>切换国家，查看年度行业构成。</p>
-      </div>
-      <div class="country-tabs" id="country-tabs" role="tablist" aria-label="选择国家"></div>
-      <div class="chart-card country-chart-card" id="country-chart-card">
-        <div class="chart-card-header"><div><h3 id="country-chart-title">印度尼西亚 · 年度总产出</h3><p id="country-chart-subtitle">2000—2023 年｜现价亿美元</p></div><button class="download-button" type="button" id="country-download">下载本国数据 CSV</button></div>
-        <div class="chart-scroll" tabindex="0" aria-label="所选国家年度行业堆叠柱状图，可横向滚动"><div class="chart-stage" id="country-chart"></div></div>
-        <div class="chart-legend" id="country-legend" aria-label="国别图行业图例"></div>
-        <div class="chart-hint">颜色在七张图中保持一致 · 点击任一柱段可固定该年的行业明细 · 手机端可左右滑动年份</div>
-      </div>
-      <div class="year-panel" id="country-year" aria-live="polite"></div>
-    </section>
-
-    <section class="section section-tint" id="sources">
-      <div class="shell sources-grid">
-        <div><p class="eyebrow eyebrow-blue">05 / 数据来源</p><h2>来源、年份与使用边界</h2><p class="sources-intro">这是一套经过 OECD 协调和模型补全的跨国可比数据，适合作内部的规模与结构参照。它不是逐家企业的收款台账。</p></div>
-        <div class="source-details">
-          <div class="source-row"><strong>时间与价格</strong><span>2026 版覆盖 2000—2023 年；金额为当年价格美元，未剔除通胀和汇率影响。2023 年相关表含预测，可能修订。原始 CSV 中的 2024 年零值未纳入。</span></div>
-          <div class="source-row"><strong>统计边界</strong><span>按企业经营所在地和最终控制方统计，包含出口相关产出；无法按 Shopee、TikTok Shop 等平台渠道剔除订单，也不覆盖没有六国当地经营实体的全部跨境销售。</span></div>
-          <div class="source-row"><strong>行业解释</strong><span>41 个 OECD ISIC 行业归并为 11 组供图表阅读。点击图例可突出对应行业；逐年和分国金额直接来自原始矩阵加总，没有交易额调整。</span></div>
-        </div>
-      </div>
-      <div class="shell source-links" aria-label="官方数据与方法链接">
-        <a href="https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html" target="_blank" rel="noopener noreferrer"><span>OECD 数据库</span><small>范围与下载入口</small></a>
-        <a href="https://www.oecd.org/content/dam/oecd/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services/analytical-amne/2026/aamne-bilateral-output.csv" target="_blank" rel="noopener noreferrer"><span>双边产出原始 CSV</span><small>图表直接计算来源</small></a>
-        <a href="https://www.oecd.org/content/dam/oecd/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services/analytical-amne/2026/readme-aamne.xlsx" target="_blank" rel="noopener noreferrer"><span>OECD Read Me</span><small>字段、单位与估算提示</small></a>
-        <a href="https://www.oecd.org/en/publications/trends-in-global-value-chains_8217c2ff-en/full-report/component-9.html" target="_blank" rel="noopener noreferrer"><span>2026 版方法说明</span><small>来源与数据局限</small></a>
-        <a href="https://www.oecd.org/en/publications/oecd-benchmark-definition-of-foreign-direct-investment-fifth-edition_7f05c0a3-en/full-report/links-between-fdi-and-other-statistics_e6f184d4.html" target="_blank" rel="noopener noreferrer"><span>产出与销售额口径</span><small>批零和保险业差异</small></a>
-      </div>
-      <details class="shell mapping-details"><summary>查看图表中 11 组行业与 OECD 41 个代码的对应关系</summary><div class="mapping-grid" id="mapping-grid"></div></details>
+  <header><div class="wrap"><div class="brand">Research <span>Related</span></div><div class="tag">研究目录</div></div></header>
+  <main class="wrap">
+    <div class="eyebrow">RESEARCH COLLECTION</div>
+    <h1>研究项目</h1>
+    <p class="intro">这里汇总不同主题的研究页面。每个项目独立存放，方便后续补充数据、更新分析和新增研究。</p>
+    <section aria-labelledby="project-heading">
+      <h2 id="project-heading">已发布项目</h2>
+      <a class="card" href="./oecd-sea-output/">
+        <span class="label">宏观研究 · OECD</span>
+        <h3>中国出海企业在东南亚六国的总产出</h3>
+        <p>解释 OECD Analytical AMNE 的统计口径，并用互动图表呈现 2000—2023 年六国合计及分国的总产出、行业结构与国别占比。</p>
+        <div class="meta"><span>互动图表 · 数据口径 · 来源链接</span><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
     </section>
   </main>
-  <footer class="footer"><div class="shell"><span>中国出海东南亚 · 宏观研究</span><span>OECD Analytical AMNE 2026｜六国合计与国别视图</span></div></footer>
+  <footer><div class="wrap">Research Related · 研究项目目录</div></footer>
 </body>
 </html>
