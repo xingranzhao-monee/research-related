@@ -35,7 +35,7 @@
   }
 
   function chartFrame(stage, svg, chartType) {
-    stage.innerHTML = `${svg}<div class="trend-tooltip" role="status" aria-live="polite"></div>`;
+    stage.innerHTML = `${svg}<div class="trend-legend" aria-label="选择国别以突出两张图中的对应数据"></div><div class="trend-tooltip" role="status" aria-live="polite"></div>`;
     const tooltip = stage.querySelector(".trend-tooltip");
     const marks = stage.querySelectorAll("[data-country][data-year]");
 
@@ -80,7 +80,7 @@
 
   function shareChart() {
     const stage = $("#share-trend-chart");
-    const W = 1120, H = 370, left = 58, right = 18, top = 28, bottom = 54;
+    const W = 1120, H = 370, left = 58, right = 18, top = 70, bottom = 54;
     const plotW = W - left - right, plotH = H - top - bottom;
     const dx = plotW / data.years.length, barW = Math.min(31, dx * .71);
     const y = share => top + plotH * (1 - share / 100);
@@ -110,7 +110,7 @@
 
   function amountChart() {
     const stage = $("#amount-trend-chart");
-    const W = 1120, H = 370, left = 58, right = 20, top = 28, bottom = 54;
+    const W = 1120, H = 370, left = 58, right = 20, top = 70, bottom = 54;
     const plotW = W - left - right, plotH = H - top - bottom;
     const step = axisStep(Math.max(...totals.flat()));
     const ceiling = Math.ceil(Math.max(...totals.flat()) / step) * step;
@@ -137,30 +137,33 @@
   }
 
   function legend() {
-    const holder = $("#trend-legend");
-    holder.replaceChildren();
-    data.countries.forEach(country => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "trend-legend-button";
-      button.setAttribute("aria-pressed", String(focusedCountry === country.code));
-      button.innerHTML = `<span style="background:${colors[country.code]}"></span>${country.name}`;
-      button.addEventListener("click", () => {
-        focusedCountry = focusedCountry === country.code ? null : country.code;
-        pinned = false;
-        shareChart();
-        amountChart();
-        legend();
-        [...holder.children].find(el => el.textContent === country.name)?.focus();
+    document.querySelectorAll(".trend-stage .trend-legend").forEach(holder => {
+      holder.replaceChildren();
+      data.countries.forEach(country => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "trend-legend-button";
+        button.setAttribute("aria-pressed", String(focusedCountry === country.code));
+        button.innerHTML = `<span style="background:${colors[country.code]}"></span>${country.name}`;
+        button.addEventListener("click", () => {
+          focusedCountry = focusedCountry === country.code ? null : country.code;
+          pinned = false;
+          shareChart();
+          amountChart();
+          legend();
+          [...document.querySelectorAll(".trend-stage .trend-legend-button")].find(el => el.textContent === country.name)?.focus();
+        });
+        holder.append(button);
       });
-      holder.append(button);
     });
   }
 
   function renderTopThree(year) {
     const i = data.years.indexOf(year);
     const holder = $("#top-three-grid");
-    holder.innerHTML = data.countries.map(country => {
+    const displayOrder = ["IDN", "VNM", "MYS", "THA", "PHL", "SGP"];
+    holder.innerHTML = displayOrder.map(code => {
+      const country = data.countries.find(item => item.code === code);
       const values = data.series[country.code][i];
       const total = sum(values);
       const ordered = values.map((value, index) => ({ value, index })).sort((a, b) => b.value - a.value || a.index - b.index).slice(0, 3);
